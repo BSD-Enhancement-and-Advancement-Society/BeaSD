@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BeaSD – eine unabhängige Community zur Förderung und Weiterentwicklung des BSD-Ökosystems.">
+  <title>BeaSD – Building a stronger BSD ecosystem</title>
+
+  <style>
+    :root {
+      --navy: #142b49;
+      --blue: #347fc1;
+      --gold: #e5b94f;
+      --light: #f1f3f5;
+      --white: #ffffff;
+      --text: #26364a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #142b49, #1d4973);
+      color: var(--white);
+      padding: 110px 8%;
+      text-align: center;
+    }
+
+    .hero .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      margin: 18px 0;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      color: #dce7f1;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 6px;
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #ffffff80;
+      color: var(--white);
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: #687789;
+    }
+
+    .systems {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .system-card {
+      background: var(--white);
+      border-radius: 9px;
+      padding: 28px;
+      border-bottom: 4px solid var(--blue);
+      box-shadow: 0 5px 20px #142b4910;
+    }
+
+    .system-card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: var(--white);
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: #536477;
+      font-size: 17px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .value {
+      padding: 20px;
+    }
+
+    .value h3 {
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+
+    .join {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .join h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .join p {
+      color: #dce7f1;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      background: #0c1c30;
+      color: #b8c5d3;
+      padding: 30px 8%;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 75px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a class="brand" href="#">Bea<span>SD</span></a>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#systems">BSD Systems</a>
+      <a href="#projects">Projects</a>
+      <a href="#community">Community</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">BSD Development & Support</div>
+      <h1>Building a stronger<br>BSD ecosystem.</h1>
+      <p>
+        An independent community dedicated to supporting,
+        improving and strengthening the BSD ecosystem.
+      </p>
+      <a class="button" href="#projects">Explore our work</a>
+      <a class="button secondary" href="#community">Get involved</a>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <h2>About BeaSD</h2>
+        <p>Independent. Community-driven. Open.</p>
+      </div>
+
+      <p>
+        BeaSD is an independent nonprofit initiative focused on
+        the development, support and promotion of BSD systems.
+        We want to bring developers and users together to help
+        build a stronger future for BSD.
+      </p>
+
+      <div class="values">
+        <div class="value">
+          <h3>Develop</h3>
+          <p>Support software, infrastructure and technical development.</p>
+        </div>
+        <div class="value">
+          <h3>Support</h3>
+          <p>Help users, developers and BSD communities.</p>
+        </div>
+        <div class="value">
+          <h3>Connect</h3>
+          <p>Build bridges across the BSD ecosystem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems">
+      <div class="section-heading">
+        <h2>The BSD ecosystem</h2>
+        <p>Supporting the wider BSD family.</p>
+      </div>
+
+      <div class="systems">
+        <article class="system-card">
+          <h3>FreeBSD</h3>
+          <p>Our primary focus for development and support.</p>
+        </article>
+
+        <article class="system-card">
+          <h3>OpenBSD</h3>
+          <p>Supporting security, reliability and open development.</p>
+        </article>
+
+        <article class="system-card">
+          <h3>NetBSD</h3>
+          <p>Supporting portability and the wider BSD community.</p>
+        </article>
+
+        <article class="system-card">
+          <h3>DragonFly BSD</h3>
+          <p>Supporting innovation across the BSD ecosystem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="about">
+      <div class="section-heading">
+        <h2>Our Projects</h2>
+        <p>Building useful things for the BSD community.</p>
+      </div>
+      <p>
+        BeaSD aims to support open-source projects, documentation,
+        development tools and community initiatives.
+        More project information will be published here.
+      </p>
+    </section>
+
+    <section class="join" id="community">
+      <h2>Become part of BeaSD.</h2>
+      <p>
+        Help us support and strengthen the BSD ecosystem.
+        Developers, testers and supporters are welcome.
+      </p>
+      <a class="button" href="https://github.com/">Visit GitHub</a>
+    </section>
+  </main>
+
+  <footer>
+    <strong>BeaSD</strong> · BSD Development & Support
+    <br>
+    Independent community initiative · 2026
+  </footer>
+
+</body>
+</html>
